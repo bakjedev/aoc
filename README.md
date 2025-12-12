@@ -1,2 +1,2 @@
-# aoc
+# aoc 2025
 horribly inefficient code that hopefully gets the right answer...
